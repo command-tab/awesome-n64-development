@@ -53,7 +53,6 @@ A curated list of Nintendo 64 development resources including toolchains, docume
 * [N64dev](http://n64dev.org/) - Useful N64 hacking links
 * [NEC VR4300 CPU Manual @ N64dev](http://n64dev.org/p/U10504EJ7V0UMJ1.pdf) - The manual for the NEC VR4300 CPU used by the Nintendo 64
 * [Console Protocols](https://sites.google.com/site/consoleprotocols/home) - Nintendo 64 hardware info, memory map, PIF boot stage reference, and JoyBus I/O documentation
-* [dragonminded N64DEV](https://dragonminded.com/n64dev/) - `libdragon` usage, Windows and Linux toolchains, and RCP documentation
 * [N64 ROM Formats](http://n64dev.org/romformats.html) - A short N64 ROM format quick reference sheet
 * [N64 ROM Formats Explained](https://www.reddit.com/r/emulation/comments/7hrvzp/the_three_different_n64_rom_formats_explained_for/?st=jn9t30t4&sh=1951de19) - Details the three commonly encountered Nintendo 64 ROM formats (use Big Endian/.z64)
 * [Accessory Reference](http://github.com/joeldipops/TransferBoy/blob/master/docs/TransferPakReference.md) - Guide on how to communicate with the Transfer Pak and Rumble Pak
@@ -86,7 +85,6 @@ A curated list of Nintendo 64 development resources including toolchains, docume
 * [n64chain](https://github.com/tj90241/n64chain) - A development toolchain based on GCC that does not depend on any proprietary Nintendo library
 * [modern-n64sdk](https://github.com/trhodeos/modern-n64sdk) - Describes how to get a modern build of GCC cross-compiling on a modern OS (Linux, Windows, macOS)
 * [portable-n64-toolchain](https://github.com/Mr-Pnut/portable-n64-toolchain) - A Dockerized toolchain based on modern-n64sdk
-* [libdragon-docker](https://github.com/anacierdem/libdragon-docker) - Dockerized toolchain based on [libdragon](https://github.com/DragonMinded/libdragon)
 * [homebrew-n64-dev](https://github.com/tehzz/homebrew-n64-dev) - macOS `gcc` and `binutils` [Homebrew](https://brew.sh) formulae for Nintendo 64 development
 * [mips64-gcc-toolchain](https://github.com/N64-tools/mips64-gcc-toolchain) - Windows and Linux scripts to automate building of a modern MIPS64 GCC toolchain for Nintendo 64 cross compilation
 * [glankk/n64](https://github.com/glankk/n64) - A collection of files and tools used to compile and test code for the Nintendo 64
@@ -239,7 +237,7 @@ A curated list of Nintendo 64 development resources including toolchains, docume
 
 ### Development Libraries
 
-* [libdragon](https://github.com/DragonMinded/libdragon) - An open-source library for Nintendo 64 development
+* [Reality Development Kit (RDK)](https://github.com/n64brew/realitydevkit) - Formerly `libdragon`; an open-source SDK for Nintendo 64 development.
 * [libn64](https://github.com/tj90241/n64chain/tree/master/libn64) - An open-source library for Nintendo 64 development, part of `n64chain`
 * [pseultra](https://github.com/pseudophpt/pseultra) - A collection of tools used to develop software for the Nintendo 64 that are distinct from the official SDK
 * [libreultra](https://github.com/n64decomp/libreultra) - A decompilation of the Nintendo 64 standard SDK library, `libultra`
@@ -248,12 +246,12 @@ A curated list of Nintendo 64 development resources including toolchains, docume
 * [n64ut](https://github.com/n64ut) - An in-progress set of modern Nintendo 64 libraries
 * [libhfx](https://github.com/Hazematman/libhfx) - An in-progress open source library for 3D graphics
 * [S2DEX Text Engine](https://github.com/someone2639/S2DEX-Text-Engine) - A text engine powered by the S2DEX microcode
-* [tiny3d](https://github.com/HailToDodongo/tiny3d) - A tiny 3D RSP microcode and C API wrapper which work with `libdragon`
+* [tiny3d](https://github.com/HailToDodongo/tiny3d) - A tiny 3D RSP microcode and C API wrapper
 
 ### Utilities
 
-* [n64_controller_test](https://github.com/Ryzee119/n64_controller_test) - A simple homebrew ROM built with `libdragon` to perform some basic controller tests
-* [controllertest](https://github.com/max257612/controllertest) - Another controller test ROM, also built with `libdragon`
+* [n64_controller_test](https://github.com/Ryzee119/n64_controller_test) - A simple homebrew ROM to perform some basic controller tests
+* [controllertest](https://github.com/max257612/controllertest) - Another controller test ROM
 * [Controller-Pak-Manager](https://github.com/manfriedn64/Controller-Pak-Manager) - A ROM that presents graphical user interface to manage Controller Pak data
 * [n64memtest](https://github.com/rasky/n64memtest) - Homebrew RDRAM memory diagnostic tool
 * [RI Probe](https://www.romhacking.net/homebrew/102/) - Dumps RDRAM values onscreen for debugging and exploring
@@ -407,10 +405,10 @@ A curated list of Nintendo 64 development resources including toolchains, docume
 * [N64brew Game Jam 2024](https://github.com/n64brew/N64brew-GameJam2024) - A collaborative minigame ROM for the N64brew Game Jam 2024
 * [N64brew Game Jam 2025](https://github.com/N64brew-Game-Jam-2025) - N64brew Game Jam 2025 submissions
 * [brick64](https://github.com/allie/brick64) - A homebrew 3D brick-breaker game using the official SDK
-* [Driving Strikers 64](https://github.com/SpookyIluha/Driving-Strikers-64) - A Nintendo 64 port of the indie Dreamcast game _Driving Strikers_ using `libdragon` and `tiny3d`
+* [Driving Strikers 64](https://github.com/SpookyIluha/Driving-Strikers-64) - A Nintendo 64 port of the indie Dreamcast game _Driving Strikers_ and `tiny3d`
 * [goose64](https://github.com/jsdf/goose64) - jsdf's _Untitled Goose Game_ "demake"
 * [helloworld](https://github.com/loociano/n64dev/tree/master/helloworld) - Hello World example using NuSystem and S2DEX microcode
-* [BrewChristmas](https://github.com/SpookyIluha/BrewChristmas) - A single 3D holiday scene built using `libdragon` and `tiny3d`
+* [BrewChristmas](https://github.com/SpookyIluha/BrewChristmas) - A single 3D holiday scene built with `tiny3d`
 * [old-castle](https://github.com/danbolt/old-castle) - A homebrew game based on a NuSystem sample from the official SDK
 * [n64-gameoflife](https://github.com/jsdf/n64-gameoflife) jsdf's implementation of the classic _Conway's Game of Life_
 * [shibamatch](https://github.com/einhov/shibamatch) - A Shiba Inu-themed memory match game
@@ -418,35 +416,35 @@ A curated list of Nintendo 64 development resources including toolchains, docume
 * [UltraEd](https://github.com/deadcast2/UltraEd/) - An in-progress level editor and game engine
 * [n64zlibbench](https://github.com/clbr/n64zlibbench) - A zlib benchmark with result display
 * [small64](https://github.com/rasky/small64) - The first Nintendo 64 4K intro (a demoscene executable that produces visuals and music using 4KB or less)
-* [chip8-n64](https://github.com/joshiggins/chip8-n64) - A [CHIP-8](https://en.wikipedia.org/wiki/CHIP-8) emulator, using `libdragon`
-* [ClassiCube](https://github.com/ClassiCube/ClassiCube) - A multi-platform Minecraft Classic / ClassiCube client with early N64 support, using `libdragon`
+* [chip8-n64](https://github.com/joshiggins/chip8-n64) - A [CHIP-8](https://en.wikipedia.org/wiki/CHIP-8) emulator
+* [ClassiCube](https://github.com/ClassiCube/ClassiCube) - A multi-platform Minecraft Classic / ClassiCube client with early N64 support
 * [gb64](https://github.com/lambertjamesd/gb64) - A Nintendo Game Boy emulator that runs on real hardware
 * [mvs64](https://github.com/rasky/mvs64) - A NeoGeo emulator
 * [n64-gba](https://github.com/Dillonb/n64-gba) - A proof of concept Game Boy Advance emulator (only runs ARMWrestler, a CPU exercise ROM)
 * [paniclab64](https://github.com/1r3n33/paniclab64) - A homebrew game inspired by _Panic Lab_ from Gigamic
 * [platformer64](https://github.com/lambertjamesd/platformer64) - An in-progress adventure platformer
-* [Pong64](https://github.com/JumpiX64/Pong64) - A port of Pong featuring additional game modes, using `libdragon`
-* [pyrite64](https://github.com/HailToDodongo/pyrite64) - A game engine and editor using `libdragon` and `tiny3d` from C++
+* [Pong64](https://github.com/JumpiX64/Pong64) - A port of Pong featuring additional game modes
+* [pyrite64](https://github.com/HailToDodongo/pyrite64) - A game engine and editor using `tiny3d` from C++
 * [aw64](https://github.com/jnmartin84/aw64) - (C++) A Nintendo 64 port of the bytecode interpreter from _Another World_/_Out of This World_
-* [Memory64-N64](https://github.com/vieux/Memory64-N64) - A Simon style memory game with Rumble Pak support, using libdragon
+* [Memory64-N64](https://github.com/vieux/Memory64-N64) - A Simon style memory game with Rumble Pak support
 * [Mine64](https://github.com/SiliconSloth/Mine64) - A Minecraft clone, using Nintendo's NuSystem library
 * [N64-NetLib](https://github.com/buu342/N64-NetLib) - A set of tools and libraries to connect your Nintendo 64 homebrew to the internet
-* [n64_bullet_demo](https://github.com/alexvnesta/n64_bullet_demo) - An example of using Bullet Physics with `libdragon`'s OpenGL branch to create physics simulations
-* [FlappyBird-N64](https://github.com/meeq/FlappyBird-N64) - A demake of _Flappy Bird_ using `libdragon`
-* [Happy Little Frog Game](https://github.com/s4Ys369/hlfg) - An in-progress platformer made with `libdragon` and `tiny3d`
-* [N64-RPG](https://github.com/breadbored/N64-RPG) - An in-progress RPG engine using `libdragon`
-* [n64triangle](https://github.com/sp1187/n64triangle) - RDP triangle demo, using `libdragon`
+* [n64_bullet_demo](https://github.com/alexvnesta/n64_bullet_demo) - An example of using Bullet Physics to create physics simulations
+* [FlappyBird-N64](https://github.com/meeq/FlappyBird-N64) - A demake of _Flappy Bird_
+* [Happy Little Frog Game](https://github.com/s4Ys369/hlfg) - An in-progress platformer made with  `tiny3d`
+* [N64-RPG](https://github.com/breadbored/N64-RPG) - An in-progress RPG engine
+* [n64triangle](https://github.com/sp1187/n64triangle) - RDP triangle demo
 * [non_nusys_demo](https://github.com/gamemasterplc/non_nusys_demo) - A complex demo built without relying on Nintendo's NuSystem library
-* [Penguins Luv Melons](https://n64squid.com/penguins-luv-melons/) - A homebrew game built with `libdragon`
+* [Penguins Luv Melons](https://n64squid.com/penguins-luv-melons/) - A simple arcade-style N64 homebrew game
 * [SpaceCube64](https://github.com/realtradam/tojam2024) - A space-like shooter game made in a weekend for TOJam 2024
 * [64doom](https://github.com/jnmartin84/64doom) - A source port of the original _DOOM_
-* [cmake-demo-rom](https://github.com/N64-tools/cmake-demo-rom) - Demonstrates building toolchains and a ROM using CMake and `libdragon`
+* [cmake-demo-rom](https://github.com/N64-tools/cmake-demo-rom) - Demonstrates building toolchains and a ROM using CMake
 * [ultra64-templates](https://github.com/stefanmielke/ultra64-templates) - Game templates/starting points for use with n64sdkmod
-* [vlak64](https://github.com/thekovic/vlak64) - A reimplementation of the classic DOS game _Vlak_ using `libdragon`
-* [BrewReality](https://github.com/SpookyIluha/BrewReality) - A 3D flight simulator tech demo built with `libdragon`, featuring 128x128 textures and dynamic sky and lighting
-* [CounterEmotion-Bar](https://github.com/SpookyIluha/CounterEmotion-Bar) - A Targem Games 3-Day GameJam 2025 entry built with `libdragon` and `tiny3d`
-* [Legend of Elya](https://github.com/Scottcjn/legend-of-elya-n64) - A Zelda-style ROM running a transformer for live LLM inference powering an NPC, built with `libdragon`
-* [hash-bench-n64](https://github.com/dmang-dev/hash-bench-n64) - Hash-algorithm benchmark ROM that times 32 cryptographic and non-cryptographic hashes (CRC, MD5, SHA-1, SHA-512, BLAKE2s, etc.) on the VR4300 and displays µs/iter and KB/s on screen, using `libdragon`
+* [vlak64](https://github.com/thekovic/vlak64) - A reimplementation of the classic DOS game _Vlak_
+* [BrewReality](https://github.com/SpookyIluha/BrewReality) - A 3D flight simulator tech demo featuring 128x128 textures and dynamic sky and lighting
+* [CounterEmotion-Bar](https://github.com/SpookyIluha/CounterEmotion-Bar) - A Targem Games 3-Day GameJam 2025 entry built with `tiny3d`
+* [Legend of Elya](https://github.com/Scottcjn/legend-of-elya-n64) - A Zelda-style ROM running a transformer for live LLM inference powering an NPC
+* [hash-bench-n64](https://github.com/dmang-dev/hash-bench-n64) - Hash-algorithm benchmark ROM that times 32 cryptographic and non-cryptographic hashes on the CPU
 
 ### Rust
 
