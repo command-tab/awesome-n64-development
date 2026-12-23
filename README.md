@@ -117,6 +117,7 @@ A curated list of Nintendo 64 development resources including toolchains, docume
 * [cor64](https://github.com/bryanperris/cor64) - An in-progress emulator written in C#
 * [Kaizen (previously Gadolinium)](https://github.com/mehmetpeker1/Kaizen) - Work-in-progress emulator written in C++, able to already play some commercial games and replay Mupen TAS movies
 * [Dillonb's dgb-n64](https://github.com/Dillonb/n64) - A low-level, accurate N64 emulator for Windows and Linux. It includes a CPU recompiler, and emulates RDP with Vulkan (via parallel-RDP).
+* [Starfruit](https://github.com/0x000NULL/starfruit) - An N64 emulator written in Rust for Windows, macOS and Linux. Boots cartridges without a PIF ROM (CIC/IPL3 HLE); the RSP runs the games' own microcode and the RDP is a software rasteriser.
 
 ### Unmaintained
 
