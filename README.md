@@ -314,6 +314,7 @@ A curated list of Nintendo 64 development resources including toolchains, docume
 * [Pokémon Stadium](https://github.com/pret/pokestadium) - An in-progress decompilation of _Pokémon Stadium_
 * [Pokémon Stadium 2](https://github.com/pret/pokestadiumgs) - An in-progress decompilation of _Pokémon Stadium 2_
 * [Quest 64](https://github.com/Rainchus/quest64-decomp) - An in-progress decompilation of _Quest 64_
+* [Resident Evil 2](https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp) - A **complete** decompilation of _Resident Evil 2_
 * [Rocket: Robot on Wheels](https://github.com/RocketRet/Rocket-Robot-On-Wheels) - An in-progress decompilation of _Rocket: Robot on Wheels_
 * [Sharkwire 64](https://github.com/Jhynjhiruu/sharkwire) - An in-progress decompilation of the SharkWire Online cartridge firmware
 * [Shadowgate 64](https://github.com/Rainchus/shadowgate64) - An in-progress decompilation of _Shadowgate 64_
